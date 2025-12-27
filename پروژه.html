@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SimpleFlow</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="left-panel">
+            <div class="top-content">
+                <h1>Welcome to SimpleFlow</h1>
+                <p>Your Gateway to Effortless Management</p>
+            </div>
+            
+            <div class="bottom-content">
+                <h2>Seamless Collaboration</h2>
+                <p>Effortlessly work together with your team in real-time.</p>
+            </div>
+        </div>
+
+        <div class="right-panel">
+            <div class="logo">
+                <span style="font-weight: bold; font-size: 20px;">SimpleFlow</span>
+            </div>
+
+            <div class="tabs">
+                <button class="tab">sign up</button>
+                <button class="tab active">sign in</button>
+            </div>
+
+            <form id="registrationForm">
+                <div class="field">
+                    <label>Username</label>
+                    <input type="text" placeholder="ahmad" id="username">
+                </div>
+
+                <div class="field">
+                    <label>Full Name</label>
+                    <input type="text" placeholder="mohammadi" id="fullname">
+                </div>
+
+                <div class="field">
+                    <label>Email</label>
+                    <input type="email" placeholder="ahmad@gmail.com" id="email">
+                </div>
+
+                <div class="field">
+                    <label>Password</label>
+                    <input type="password" placeholder="********" id="password">
+                </div>
+
+                <ul class="check-list">
+                    <li>Password Strength: weak (min 8 chars)</li>
+                    <li>Contains a number or symbol</li>
+                    <li>No name or email in password</li>
+                </ul>
+
+                <button type="submit" id="submitBtn" disabled>Create Account</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
